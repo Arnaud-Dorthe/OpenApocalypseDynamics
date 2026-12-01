@@ -15,3 +15,10 @@
 
 # Set language, same as https://github.com/modelica/ModelicaStandardLibrary/pull/4442
 *.mo linguist-language=Modelica
+
+# Fork: keep this README when both sides touch it. A one-sided
+# upstream edit still replaces the file, so sync through
+# sync-upstream.sh, which restores README.md after every merge.
+# The driver is the command "true" (it leaves our copy in place):
+#   git config --local merge.ours.driver true
+README.md merge=ours
